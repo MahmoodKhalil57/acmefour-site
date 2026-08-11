@@ -2,8 +2,8 @@
   "$schema": "https://odash.dev/schema/v1/project.json",
   "version": 1,
   "project": {
-    "name": "Qalam & Ahar",
-    "slug": "qalam-ahar"
+    "name": "Acme Four",
+    "slug": "acmefour"
   },
   "forms": [
     {
